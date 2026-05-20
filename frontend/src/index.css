@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-white text-gray-900 antialiased;
+}
+
+.page-enter {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.seat-btn {
+  @apply w-10 h-10 rounded-md text-xs font-semibold flex items-center justify-center transition-all duration-200;
+}
+
+.skeleton {
+  @apply animate-pulse bg-gray-200 rounded;
+}
